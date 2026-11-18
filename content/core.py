@@ -577,7 +577,8 @@ PAGES = [
           "<a href=\"https://lupsonline.nl/\">LupsOnline.nl</a>, WordPress-bureau uit Voorthuizen voor het ontwerpen, bouwen, hosten en onderhouden van websites.",
           "<a href=\"https://www.vanderzwaard.nl/\">vanderzwaard.nl</a>, boekhoudkantoor in Den Haag.",
           "<a href=\"https://dlsa.nl/\">Letsel advocaat</a>, letselschadeadvocaten.",
-          "<a href=\"https://advocaat-vanwegen.nl\">Advocaat van Wegen</a>, advocatenkantoor met arbeidsrecht in Den Haag."
+          "<a href=\"https://advocaat-vanwegen.nl\">Advocaat van Wegen</a>, advocatenkantoor met arbeidsrecht in Den Haag.",
+          "<a href=\"https://triltechniek.eu/producten/aandrijvingen-en-complete-trilapparaten/trillingsdempers/\">trillingsdemper</a>, trillingsdempers voor trilmotoren en trilapparatuur."
           ]),
   ("p", "123 Bedrijf Starten heeft geen zeggenschap over de inhoud van externe sites."),
  ],
