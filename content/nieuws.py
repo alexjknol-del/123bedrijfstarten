@@ -5,6 +5,33 @@ from .common import OA_MERK, WO_MERK, oa, wo
 ARTIKELEN = [
 
 {
+ "path": 'nieuws/auto-financieren-zonder-complete-jaarcijfers/',
+ "date": '2026-12-01',
+ "crumb": 'Auto financieren',
+ "title": 'Auto financieren als je cijfers nog niet compleet zijn',
+ "desc": 'Jaarcijfers nog niet klaar en toch een auto nodig? Welke lease- en financieringsroutes er zijn en welke stukken vast klaar kunnen liggen.',
+ "kicker": 'Financiering',
+ "h1": 'Auto financieren als je cijfers nog niet compleet zijn',
+ "lead": 'Stel: je hebt een koper voor je bedrijf, of je hebt gewoon een nieuwe auto nodig, maar je jaarcijfers zijn nog niet klaar. Klinkt als een vastloper, maar er zijn meer routes dan je denkt. Hieronder leg ik in gewone taal uit welke opties je hebt en wat je alvast kunt regelen.',
+ "blocks": [
+  ('h2', 'Waarom jaarcijfers belangrijk lijken maar niet altijd nodig zijn'),
+  ('p', 'Veel financiers vragen jaarcijfers omdat ze daarmee het risico inschatten. Toch betekent het ontbreken van definitieve cijfers niet automatisch dat je niet bij een financier terechtkan. Vooral voor leaseconstructies kijken aanbieders vaak naar actuele omzet, privé-inkomen en bedrijfsprognoses.'),
+  ('h2', 'Praktische opties als je jaarcijfers ontbreken'),
+  ('p', 'Er zijn verschillende wegen die je kunt bewandelen. Denk aan:'),
+  ('ul', ['operational lease of financial lease bij gespecialiseerde aanbieders', 'privéfinanciering of persoonlijke lening als tijdelijke oplossing', 'een borgstelling of garant van een derde', 'gebruik van recente bankafschriften of tussentijdse cijfers']),
+  ('p', 'Sommige leasebedrijven adverteren expliciet met mogelijkheden voor ondernemers zonder volledige jaaradministratie. Als je snel wilt starten kun je bijvoorbeeld kiezen voor een optie speciaal bedoeld voor ondernemers met incomplete jaarcijfers, zoals leasen zonder jaarcijfers, waar soms naar alternatieve bewijsstukken wordt gekeken. Kijk daarvoor ook eens naar de opties voor leasen via <a target="_blank" rel="noopener" href="https://lpfs.nl/">LPFS</a>. Daar vind je veel mogelijkheden en vind je jouw bedrijfswagens waar je naar op zoek bent.'),
+  ('h2', 'Wat je wel alvast kunt voorbereiden'),
+  ('p', 'Je maakt het jezelf een stuk makkelijker door alvast deze documenten klaar te hebben: bankafschriften van de afgelopen maanden, voorlopige btw-aangiften, een korte bedrijfsprognose en jouw identiteitsbewijs. Ook een korte toelichting waarom de jaarcijfers nog ontbreken (bijvoorbeeld vertraagde boekhouding of wisseling van accountant) geeft vaak vertrouwen.'),
+  ('h2', 'Wanneer je beter kunt wachten'),
+  ('p', 'Als je financiering afhankelijk is van een extreem gunstige rente of als de investering groot is, kan het slimmer zijn even te wachten tot de definitieve cijfers er zijn. Dan vergroot je de kans op betere voorwaarden en voorkom je extra borg of hogere kosten.'),
+  ('p', 'Kort samengevat: ontbrekende jaarcijfers zijn niet altijd een blokkade. Kijk naar alternatieve leenvormen, verzamel bruikbare bewijsstukken en vergelijk aanbieders, en zo kom je vaak toch achter het stuur van je nieuwe auto.'),
+ ],
+ "related": [
+  ("Nieuws", "/nieuws/"),
+ ],
+},
+
+{
  "path": 'nieuws/veiligheid-bij-alleen-werken/',
  "date": '2026-11-11',
  "crumb": 'Veilig alleen werken',
