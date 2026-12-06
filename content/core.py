@@ -579,7 +579,16 @@ PAGES = [
           "<a href=\"https://dlsa.nl/\">Letsel advocaat</a>, letselschadeadvocaten.",
           "<a href=\"https://advocaat-vanwegen.nl\">Advocaat van Wegen</a>, advocatenkantoor met arbeidsrecht in Den Haag.",
           "<a href=\"https://triltechniek.eu/producten/aandrijvingen-en-complete-trilapparaten/trillingsdempers/\">trillingsdemper</a>, trillingsdempers voor trilmotoren en trilapparatuur.",
-          "<a href=\"https://www.vissermarketing.nl/seo-ai-search/linkbuilding/\">linkbuilding</a>, linkbuilding als onderdeel van vindbaarheid door Visser Marketing."
+          "<a href=\"https://www.vissermarketing.nl/seo-ai-search/linkbuilding/\">linkbuilding</a>, linkbuilding als onderdeel van vindbaarheid door Visser Marketing.",
+          "<a href=\"https://www.intermax.nl/over-intermax/digitale-autonomie/\">Digitale soevereiniteit</a>, Intermax levert cloud- en hostingdiensten en schrijft over digitale autonomie.",
+          "<a href=\"https://www.medicalchairs.nl/nl/producten/zadelkrukken/\">zadelkrukken</a>, Medical Chairs verkoopt behandelstoelen en zadelkrukken.",
+          "<a href=\"https://www.ptvlogistics.com/nl/producten/ptv-optiflow\">rittenplanning software</a>, PTV Logistics ontwikkelt software voor rittenplanning.",
+          "<a href=\"https://www.werkindewinkel.nl/cao-retail-non-food\">cao detailhandel 2026</a>, Werkindewinkel.nl geeft uitleg over de cao voor de detailhandel.",
+          "<a href=\"https://wesseling-bv.com/nl/producten/behandeltafels/\">behandeltafel</a>, Wesseling levert behandeltafels voor zorgpraktijken.",
+          "<a href=\"https://www.leadtoday.nl/expertises/b2b-marketing/b2b-marketingstrategie\">b2b marketingstrategie</a>, LeadToday is een online marketingbureau in Rotterdam.",
+          "<a href=\"https://www.financefactor.nl/dienst/interim-management/\">interim finance professional</a>, Finance Factor levert interim finance professionals.",
+          "<a href=\"https://www.newroots.nl/diensten/google-grants/\">google grants</a>, New Roots helpt goede doelen met fondsenwerving en Google Grants.",
+          "<a href=\"https://www.fruitopjewerk.nl/fruit-op-het-werk/\">Fruit op het werk</a>, Fruitopjewerk.nl bezorgt vers fruit op kantoor."
           ]),
   ("p", "123 Bedrijf Starten heeft geen zeggenschap over de inhoud van externe sites."),
  ],
