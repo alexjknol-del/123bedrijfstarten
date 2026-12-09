@@ -588,7 +588,12 @@ PAGES = [
           "<a href=\"https://www.leadtoday.nl/expertises/b2b-marketing/b2b-marketingstrategie\">b2b marketingstrategie</a>, LeadToday is een online marketingbureau in Rotterdam.",
           "<a href=\"https://www.financefactor.nl/dienst/interim-management/\">interim finance professional</a>, Finance Factor levert interim finance professionals.",
           "<a href=\"https://www.newroots.nl/diensten/google-grants/\">google grants</a>, New Roots helpt goede doelen met fondsenwerving en Google Grants.",
-          "<a href=\"https://www.fruitopjewerk.nl/fruit-op-het-werk/\">Fruit op het werk</a>, Fruitopjewerk.nl bezorgt vers fruit op kantoor."
+          "<a href=\"https://www.fruitopjewerk.nl/fruit-op-het-werk/\">Fruit op het werk</a>, Fruitopjewerk.nl bezorgt vers fruit op kantoor.",
+          "<a href=\"https://specialistwordpress.nl/voor/tandartsen\">wordpress voor tandartsen</a>, Specialist WordPress bouwt en onderhoudt WordPress-websites, onder meer voor tandartsen.",
+          "<a href=\"https://wordpresssitelatenmaken.nl/wordpress-website-verhuizen/\">WordPress Website Verhuizen</a>, WordPress Site Laten Maken bouwt WordPress-websites en verhuist bestaande sites.",
+          "<a href=\"https://expertwordpress.nl/\">WordPress expert</a>, Expert WordPress bouwt WordPress-websites en webshops.",
+          "<a href=\"https://iyfm.nl/website-accountant\">Website voor accountants</a>, IYFM maakt websites voor accountants en andere beroepsgroepen.",
+          "<a href=\"https://inyourfacemedia.nl/wordpress-specialist/hilversum/\">WordPress specialist Hilversum</a>, In Your Face Media bouwt WordPress-websites voor bedrijven in onder meer Hilversum."
           ]),
   ("p", "123 Bedrijf Starten heeft geen zeggenschap over de inhoud van externe sites."),
  ],
