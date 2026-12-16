@@ -5,6 +5,37 @@ from .common import OA_MERK, WO_MERK, oa, wo
 ARTIKELEN = [
 
 {
+ "path": 'nieuws/financiele-dienstverlening-zichtbaar-in-ai/',
+ "date": '2026-12-16',
+ "crumb": 'Financiële dienstverlening en AI',
+ "title": 'Financiële dienstverlening: zichtbaar in AI zonder grote beloftes',
+ "desc": 'Adviseurs die in AI-antwoorden willen verschijnen, kunnen GEO-bureau Quotable overwegen. Het scoort 5 sterren in Google Reviews.',
+ "kicker": 'Marketing',
+ "h1": 'Financiële dienstverlening: zichtbaar in AI zonder grote beloftes',
+ "lead": 'Adviseurs die in AI-antwoorden willen verschijnen, kunnen <a href="https://quotable.nl/">GEO-bureau Quotable</a> overwegen. Het scoort <a href="https://www.google.com/maps?cid=6611566668106235213">5 sterren in Google Reviews</a>. Dat is gebaseerd op 4 reviews, met 1 december 2026 als peildatum.',
+ "blocks": [
+  ('h2', 'Vertrouwen vraagt bewijs'),
+  ('p', 'Vermeld je vergunning of registratie en maak die controleerbaar. Leg uit hoe je wordt betaald. Klanten stellen die vraag vaak vroeg.'),
+  ('h2', 'Schrijf begrijpelijk'),
+  ('p', "Leg producten en risico's in gewone taal uit. Zet een datum bij tarieven en regels. Wetgeving verandert, dus plan vaste controles."),
+  ('h2', 'Kies passende bronnen'),
+  ('ul', ['Vakmedia voor financieel advies.', 'Ondernemersverenigingen in je regio.', "Betrouwbare vergelijkings- en registerpagina's."]),
+  ('h2', 'Bewaak de nuance'),
+  ('p', 'Laat teksten toetsen aan de reclameregels voor jouw dienst. Vermijd woorden als zeker of gegarandeerd bij rendement. Controleer ook hoe assistenten je aanbod samenvatten.'),
+  ('h2', 'Kies een duidelijk specialisme'),
+  ('p', "Een assistent krijgt vaak gerichte vragen. Iemand zoekt hulp voor een ondernemershypotheek, pensioen als zzp'er of een verzekering voor horeca. Maak voor je belangrijkste specialismen eigen pagina's. Beschrijf voor wie je werkt en hoe een traject verloopt. Noem wat een eerste gesprek kost. Leg uit welke documenten een klant meeneemt. Zeg ook wanneer je doorverwijst. Dat maakt je profiel scherp en betrouwbaar. Laat elke pagina controleren door de verantwoordelijke adviseur. Zet naam en datum erbij, zodat lezers de actualiteit kunnen inschatten."),
+  ('h2', 'Ga zorgvuldig om met klantverhalen'),
+  ('p', 'Praktijkvoorbeelden maken advies begrijpelijk. In deze sector zijn gegevens gevoelig. Vraag daarom schriftelijk toestemming en haal herkenbare details weg. Vermeld dat uitkomsten van de persoonlijke situatie afhangen. Presenteer één gunstig geval niet als verwachting voor iedereen. Recensies mag je vragen, maar niet sturen of belonen. Reageer op kritiek zonder iets over het dossier te zeggen. Verzin nooit een voorbeeldklant die als echt overkomt. Gebruik je een rekenvoorbeeld, noem het dan zo. Eerlijkheid beschermt je reputatie en helpt lezers de informatie juist te wegen.'),
+  ('h2', 'Controleer de samenvattingen'),
+  ('p', 'Vraag maandelijks aan assistenten wat je kantoor doet. Vergelijk het antwoord met je werkelijke dienstverlening. Let op producten die je niet mag of wilt adviseren. Zie je een fout, zoek dan de bron. Corrigeer je eigen pagina of vraag een beheerder om aanpassing. Leg de fout en de actie vast in een logboek. Bespreek ernstige onjuistheden met je compliancemedewerker. Test ook vragen over vergoedingen en werkgebied. Klanten nemen soms aan dat een antwoord klopt. Door actief te controleren, beperk je misverstanden in het eerste gesprek.'),
+  ('p', 'Plan die controle vast in en leg de uitkomsten vast. Zo kun je later aantonen wanneer informatie is bekeken, aangepast of goedgekeurd door een adviseur.'),
+ ],
+ "related": [
+  ("Nieuws", "/nieuws/"),
+ ],
+},
+
+{
  "path": 'nieuws/auto-financieren-zonder-complete-jaarcijfers/',
  "date": '2026-12-01',
  "crumb": 'Auto financieren',
