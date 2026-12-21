@@ -5,6 +5,36 @@ from .common import OA_MERK, WO_MERK, oa, wo
 ARTIKELEN = [
 
 {
+ "path": 'nieuws/je-eigen-bedrijf-starten-vanuit-huis-wat-regel-je-als-eerste/',
+ "date": '2026-12-21',
+ "crumb": 'Je eigen bedrijf starten vanuit huis',
+ "title": 'Je eigen bedrijf starten vanuit huis: wat regel je als eerste?',
+ "desc": 'Veel bedrijven beginnen aan de keukentafel, met een laptop en een idee dat al maanden rondzingt. De eerste stappen kosten weinig geld.',
+ "kicker": 'Starten',
+ "h1": 'Je eigen bedrijf starten vanuit huis: wat regel je als eerste?',
+ "lead": 'Veel bedrijven beginnen aan de keukentafel, met een laptop en een idee dat al maanden rondzingt. De eerste stappen kosten weinig geld. Ze bepalen wel hoe soepel de rest van het eerste jaar gaat.',
+ "blocks": [
+  ("raw", '<figure class="foto" style="margin:0 0 24px"><img src="/img/nieuws/je-eigen-bedrijf-starten-vanuit-huis-wat-regel-je-als-eerste.jpg" alt="eigen bedrijf starten vanuit huis" width="1200" height="800" loading="eager" style="width:100%;height:auto;border-radius:inherit"></figure>'),
+  ("raw", '<h2>Begin bij wat je verkoopt</h2>'),
+  ("raw", '<p>Wie zoekt op <a href="https://bloeise.nl/een-eigen-bedrijf-starten-vanuit-huis-zonder-geld-kijk-hier-voor-ideeen/">eigen bedrijf starten vanuit huis</a>, leest al snel over een logo en een website. Begin liever bij de vraag wie er voor je dienst of product gaat betalen. Bel drie mensen die bij je doelgroep horen en vraag hoe ze hun probleem nu oplossen. Hun antwoord zegt meer dan een ondernemingsplan van twintig pagina\'s.</p>'),
+  ("raw", '<p>Houd het aanbod in het begin smal. Een tekstschrijver die alleen productteksten voor webshops maakt, is makkelijker te vinden en makkelijker aan te bevelen dan iemand die alles met tekst doet.</p>'),
+  ("raw", "<p>Test je idee klein. Verkoop de eerste opdracht aan een kennis tegen een eerlijke prijs en vraag daarna wat beter kon. Maak je producten, bied dan eerst een kleine voorraad aan via een marktplaats of een pop-upwinkel voordat je een webshop laat bouwen. Zo leer je wat klanten willen betalen, zonder dat je eerst duizenden euro's uitgeeft.</p>"),
+  ("raw", '<h2>De formele kant</h2>'),
+  ("raw", '<p>Voor de meeste thuisstarters is een eenmanszaak de logische rechtsvorm. Je schrijft je in bij de KVK, die je gegevens doorgeeft aan de Belastingdienst. Ben je btw-plichtig, dan volgen je btw-nummers vanzelf. Kijk ook in je huurcontract en het omgevingsplan van je gemeente. Niet elk huis mag klanten ontvangen of een bedrijfsbus voor de deur hebben.</p>'),
+  ("raw", '<p>Open een aparte zakelijke rekening, ook als het voor een eenmanszaak niet verplicht is. Bij elke btw-aangifte scheelt dat uren zoeken in je privéafschriften. Vraag ook na of je inboedelverzekering zakelijke spullen dekt. Een laptop die je thuis voor je bedrijf gebruikt, valt daar lang niet altijd onder.</p>'),
+  ("raw", '<h2>Ondernemen is meer dan een inschrijving</h2>'),
+  ("raw", '<p>Een KVK-nummer maakt je formeel ondernemer. Het echte werk zit in risico nemen, keuzes maken en klanten binnenhalen, ook in maanden dat het stil is. Twijfel je of dat bij je past, lees dan eerst <a href="https://bloeise.nl/wat-is-ondernemen-precies/">wat is ondernemen precies</a> en zet daarna pas de stap.</p>'),
+  ("raw", '<p>Maak een eenvoudige begroting voor het eerste jaar. Zet erin wat je per maand minimaal nodig hebt voor je vaste lasten, verzekeringen en een buffer voor de belasting. Reken daarna terug hoeveel opdrachten of verkopen dat betekent. Voor de meeste starters valt dat getal hoger uit dan ze dachten.</p>'),
+  ("raw", '<h2>Werken en wonen op dezelfde plek</h2>'),
+  ("raw", '<p>Thuiswerken klinkt ideaal tot de was op je bureau ligt. Spreek met je huisgenoten vaste werktijden af en geef je werkplek een eigen hoek, al is het een tafel bij het raam. Een deur die je om zes uur dicht kunt doen, helpt meer dan je zou denken.</p>'),
+  ("raw", "<p>Reken de eerste maanden niet op een volle agenda. De meeste eerste opdrachten komen via mensen die je al kennen. Vertel dus in je omgeving wat je gaat doen, ook aan de buren en oud-collega's, en vraag of ze je naam willen doorgeven. Een eenvoudige website met je aanbod, je prijzen en een telefoonnummer is in het begin genoeg.</p>"),
+ ],
+ "related": [
+  ("Nieuws", "/nieuws/"),
+ ],
+},
+
+{
  "path": 'nieuws/gegevens-op-je-eerste-eigen-product/',
  "date": '2026-12-21',
  "crumb": 'Gegevens op je eerste product',
