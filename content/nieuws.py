@@ -5,6 +5,43 @@ from .common import OA_MERK, WO_MERK, oa, wo
 ARTIKELEN = [
 
 {
+ "path": 'nieuws/gegevens-op-je-eerste-eigen-product/',
+ "date": '2026-12-21',
+ "crumb": 'Gegevens op je eerste product',
+ "title": 'Zo regel je de gegevens op je eerste eigen product',
+ "desc": 'Welke gegevens staan er op elk exemplaar van een eerste eigen product? Vaste en wisselende gegevens, officiële barcodes, batchcodes en een codeermethode die meegroeit.',
+ "kicker": 'Starten',
+ "h1": 'Zo regel je de gegevens op je eerste eigen product',
+ "lead": 'Je recept is af, de verpakking is ontworpen en een eerste winkel toont interesse. Dan komt de vraag die veel starters onderschatten: welke gegevens staan er straks op elk exemplaar?',
+ "blocks": [
+  ("raw", '<figure class="foto" style="margin:0 0 24px"><img src="/img/nieuws/gegevens-op-je-eerste-eigen-product.jpg" alt="Bezorger die de streepjescode van een pakket scant" width="1200" height="800" loading="eager" style="width:100%;height:auto;border-radius:inherit"></figure>'),
+  ("raw", '<p>Wie zelf gaat produceren, heeft te maken met de codering van producten. Regel je dat vroeg, dan scheelt het later veel herstelwerk.</p>'),
+  ("raw", '<h2>Stap 1: scheid vaste en wisselende gegevens</h2>'),
+  ("raw", '<p>Niet alle informatie op een verpakking verandert. Sommige gegevens drukt de drukker in één keer mee in het ontwerp. Andere gegevens wisselen per productierun en zet je er pas tijdens het produceren op.</p>'),
+  ("raw", '<ul><li>Vast: merknaam, ingrediënten, gebruiksaanwijzing, veiligheidswaarschuwingen en je bedrijfsgegevens.</li><li>Wisselend: productiedatum, houdbaarheidsdatum en batchcode.</li><li>Soms wisselend: een actiecode of wedstrijd die maar een paar weken loopt.</li></ul>'),
+  ("raw", '<p>Die wisselende gegevens bepalen welke apparatuur je nodig hebt. Hier zit dus de echte keuze. Een verkeerde houdbaarheidsdatum kan een hele partij onverkoopbaar maken.</p>'),
+  ("raw", '<h2>Stap 2: vraag officiële barcodes aan</h2>'),
+  ("raw", '<p>Een barcode kun je niet zomaar zelf verzinnen. In Nederland geeft <a href="https://gs1.nl/en/barcodes/article-codes/ean-13gtin">GS1 Nederland</a> de standaard artikelcodes uit, ook wel EAN-13 of GTIN genoemd. Volgens GS1 nemen platforms als bol.com en Amazon alleen artikelen met zo&#39;n code op.</p>'),
+  ("raw", '<p>Let op het aantal codes dat je nodig hebt. Elke variant krijgt een eigen nummer, dus ook elke smaak, kleur of maat. Begin je met drie smaken in twee formaten? Dan heb je al zes codes nodig.</p>'),
+  ("raw", '<p>Koop de codes bij het officiële uitgiftepunt. GS1 wijst erop dat goedkopere codes van andere aanbieders niet altijd uniek zijn. Dat merk je pas als een webwinkel of groothandel je artikel weigert.</p>'),
+  ("raw", '<h2>Stap 3: maak elke batch herleidbaar</h2>'),
+  ("raw", '<p>Een batchcode lijkt voor een kleine starter overdreven. Toch is het een verstandige gewoonte. Gaat er iets mis met een grondstof, dan weet je precies welke producten het betreft. Noteer per batch ook welke grondstoffen en leveranciers je gebruikte, zodat je snel kunt terugzoeken.</p>'),
+  ("raw", '<p>Zonder batchcode moet je bij twijfel al je voorraad uit de schappen halen. Met een batchcode beperk je een terugroepactie tot één productierun. Dat spaart geld, en het beschermt de naam die je net aan het opbouwen bent.</p>'),
+  ("raw", '<h2>Stap 4: kies een methode die met je meegroeit</h2>'),
+  ("raw", '<p>In het begin produceer je vaak kleine aantallen. Groeit de vraag, dan wil je de wisselende gegevens niet meer met de hand aanbrengen. Professionele codering gebeurt dan direct na of zelfs tijdens het vullen, in het tempo van de verpakkingslijn.</p>'),
+  ("raw", '<p>Denk daarom vooruit. Een goed systeem past de gegevens snel aan zonder lange omschakeltijd. Ook een tijdelijke actiecode of een seizoensvariant is dan geen gedoe meer. Een overzicht van technieken voor de <a href="https://coding.koenig-bauer.com/nl/p/consumer">codering van producten</a> in de consumentensector vind je bij <a href="https://coding.koenig-bauer.com/nl/">Koenig &amp; Bauer Coding</a>. Daar staat ook welke gegevens fabrikanten van consumentengoederen meestal op hun verpakkingen zetten, van houdbaarheidsdatum tot promotiecode.</p>'),
+  ("raw", '<h2>Veelgestelde vragen</h2>'),
+  ("raw", '<h3>Wat is het verschil tussen een barcode en een batchcode?</h3>'),
+  ("raw", '<p>Een barcode staat voor het artikel zelf, bijvoorbeeld een fles van 750 ml in één smaak. Een batchcode vertelt uit welke productierun dat ene exemplaar komt.</p>'),
+  ("raw", '<h3>Heb ik voor elke smaak een aparte barcode nodig?</h3>'),
+  ("raw", '<p>Ja. Elke variant krijgt een eigen artikelcode, of het nu gaat om smaak, kleur of formaat.</p>'),
+ ],
+ "related": [
+  ("Nieuws", "/nieuws/"),
+ ],
+},
+
+{
  "path": 'nieuws/financiele-dienstverlening-zichtbaar-in-ai/',
  "date": '2026-12-16',
  "crumb": 'Financiële dienstverlening en AI',
