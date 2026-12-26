@@ -5,6 +5,37 @@ from .common import OA_MERK, WO_MERK, oa, wo
 ARTIKELEN = [
 
 {
+ "path": 'nieuws/fout-in-je-btw-aangifte-herstellen/',
+ "date": '2026-12-26',
+ "crumb": 'Fout in je btw-aangifte',
+ "title": 'Fout in je btw-aangifte ontdekt: zo herstel je het',
+ "desc": 'Een vergeten factuur of een verkeerd percentage in je btw-aangifte? Wanneer je een suppletie doet, welke termijn geldt en waarom wachten onverstandig is.',
+ "kicker": 'Financiën',
+ "h1": 'Fout in je btw-aangifte ontdekt: zo herstel je het',
+ "lead": 'Een factuur in het verkeerde kwartaal, 9 procent in plaats van 21 of een privéaankoop die toch in de boeken staat. Vroeg of laat maakt bijna elke ondernemer een fout in de btw. Hoe je die herstelt, hangt af van het bedrag en van het moment.',
+ "blocks": [
+  ("raw", '<h2>Kijk eerst hoe groot het verschil is</h2>'),
+  ("raw", '<p>Reken uit hoeveel btw je per saldo te veel of te weinig hebt aangegeven. Tel alle fouten uit die periode bij elkaar op. Blijft het verschil onder de 1.000 euro, dan mag je het verwerken in je eerstvolgende aangifte. Is het hoger, dan doe je een aparte correctie: de suppletie. Dat gaat via Mijn Belastingdienst Zakelijk.</p>'),
+  ("raw", '<h2>Acht weken de tijd</h2>'),
+  ("raw", '<p>Sinds 1 januari 2025 geldt een vaste termijn. Zodra je ontdekt dat je te weinig btw hebt aangegeven, moet je dat binnen acht weken melden. De plicht geldt voor het lopende jaar en de vijf jaren ervoor. Noteer daarom de datum waarop je de fout vond en bewaar de berekening erbij.</p>'),
+  ("raw", '<p>Wacht niet tot de jaarrekening klaar is als je de fout al kent. Je boekhouder kan de correctie vaak binnen een uur voorbereiden als jij de juiste factuur aanlevert.</p>'),
+  ("raw", '<h2>Waarom zelf melden verschil maakt</h2>'),
+  ("raw", '<p>Een suppletie telt als vrijwillig zolang de Belastingdienst de fout nog niet kent en ook nog niet op het spoor is. Meld je pas nadat er een controle is aangekondigd, dan ben je meestal te laat. De kans op een boete is dan een stuk groter, zeker als het erop lijkt dat je het wist en niets deed.</p>'),
+  ("raw", '<table style="width:100%;border-collapse:collapse;margin:22px 0"><thead><tr><th style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Situatie</th><th style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Wat je doet</th></tr></thead><tbody><tr><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Verschil onder 1.000 euro</td><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Meenemen in de volgende aangifte</td></tr><tr><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Verschil van 1.000 euro of meer</td><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Suppletie, binnen acht weken na ontdekking</td></tr><tr><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Te veel btw betaald</td><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Ook corrigeren, je krijgt het terug</td></tr><tr><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Fout over meerdere jaren</td><td style="text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #d9d9d9;vertical-align:top">Per jaar uitrekenen, eerst advies vragen</td></tr></tbody></table>'),
+  ("raw", '<h2>Als het meer is dan een slordigheid</h2>'),
+  ("raw", "<p>Soms gaat het niet om een vergeten factuur. Denk aan omzet die jarenlang buiten de boeken bleef, of aan btw die is teruggevraagd op kosten die er niet waren. Dan komt er meer bij kijken dan een formulier, want zo'n melding kan ook strafrechtelijke gevolgen hebben.</p>"),
+  ("raw", '<p>Laat je in dat geval adviseren voordat je iets instuurt. <a href="https://www.huygenlammersadvocaten.nl/expertises/inkeer-vrijwillige-verbetering">Op de pagina over inkeer en vrijwillige verbetering van Huygen Lammers Advocaten</a> lees je wanneer een melding nog op tijd is. Dit advocatenkantoor staat ondernemers bij in zaken met de Belastingdienst en de FIOD.</p>'),
+  ("raw", '<h2>Zo voorkom je de volgende fout</h2>'),
+  ("raw", '<p>De meeste btw-fouten ontstaan in de laatste week voor de deadline. Reserveer daarom elke maand een vast uur voor je administratie. Loop dan deze punten na:</p>'),
+  ("raw", '<ul><li>Staat op elke inkoopfactuur het btw-nummer van de leverancier?</li><li>Heb je bij klanten in een ander EU-land gecontroleerd of hun btw-nummer geldig is?</li><li>Klopt het percentage bij producten die onder het lage tarief vallen?</li><li>Sluit de omzet in je boekhouding aan op de aangifte van vorig kwartaal?</li></ul>'),
+  ("raw", '<p>Zet de btw die je ontvangt op een aparte rekening. Dan ligt het geld klaar, ook als je een keer moet bijbetalen.</p>'),
+ ],
+ "related": [
+  ("Nieuws", "/nieuws/"),
+ ],
+},
+
+{
  "path": 'nieuws/je-eigen-bedrijf-starten-vanuit-huis-wat-regel-je-als-eerste/',
  "date": '2026-12-21',
  "crumb": 'Je eigen bedrijf starten vanuit huis',
